@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.DS_Store
+blockshield_env/
+__pycache__/
+catboost_info/
+data/
+outputs/
